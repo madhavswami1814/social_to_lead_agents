@@ -1,0 +1,46 @@
+{
+  "product": "AutoStream",
+  "description": "AutoStream is a SaaS product that provides automated video editing tools for content creators on platforms like YouTube, Instagram, TikTok, and more.",
+  "chunks": [
+    {
+      "id": "product_overview",
+      "content": "AutoStream is a SaaS platform offering automated video editing tools designed for content creators. It uses AI to automatically edit, caption, and enhance videos for publishing across social media.",
+      "category": "product"
+    },
+    {
+      "id": "pricing_basic",
+      "content": "AutoStream Basic Plan costs $29 per month. The Basic Plan includes 10 videos per month and supports up to 720p resolution video output.",
+      "category": "pricing"
+    },
+    {
+      "id": "pricing_pro",
+      "content": "AutoStream Pro Plan costs $79 per month. The Pro Plan includes unlimited video editing, 4K resolution output, and AI-generated captions. It is ideal for serious content creators.",
+      "category": "pricing"
+    },
+    {
+      "id": "plans_comparison",
+      "content": "AutoStream offers two plans: Basic ($29/month, 10 videos, 720p) and Pro ($79/month, unlimited videos, 4K, AI captions). Pro is recommended for full-time creators needing scale.",
+      "category": "pricing"
+    },
+    {
+      "id": "policy_refund",
+      "content": "AutoStream's refund policy: no refunds are issued after 7 days of purchase. Customers are encouraged to evaluate the product within the first 7 days for a refund eligibility.",
+      "category": "policy"
+    },
+    {
+      "id": "policy_support",
+      "content": "AutoStream provides 24/7 customer support exclusively for Pro plan subscribers. Basic plan users can access community support and documentation.",
+      "category": "policy"
+    },
+    {
+      "id": "features_ai_captions",
+      "content": "AutoStream's AI captions feature automatically generates accurate subtitles and captions for videos, available only on the Pro Plan.",
+      "category": "features"
+    },
+    {
+      "id": "features_4k",
+      "content": "AutoStream supports 4K resolution video output on the Pro Plan, making it perfect for YouTube creators and high-quality content.",
+      "category": "features"
+    }
+  ]
+}
